@@ -7,7 +7,7 @@ int main() {
     char first, middle, last;
     // Store your initials in these variables
     first = 'M';
-    middle = 'N';
+    middle = 'A';
     last = 'L';
     cout << first << middle << last << endl;
     return 0;
